@@ -35,4 +35,4 @@ Examples of cases where both Road\_Link and Offroad\_Link might be
     is loaded will be connected to both Road\_Links and Offroad\_Links.
 
 ## Relationships
-![Relationships with the Location table](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/location.png)
+![Relationships with the Location table](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/location.png)

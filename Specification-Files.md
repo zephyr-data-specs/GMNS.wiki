@@ -43,4 +43,4 @@ controls.
 
 The relationships between the various tables in the specification are described in the following entity-relationship diagram.
 
-![Entity-relationship diagram for full specification](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/full_diagram.png)
+![Entity-relationship diagram for full specification](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/full_diagram.png)

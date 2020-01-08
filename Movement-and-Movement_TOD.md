@@ -43,4 +43,4 @@ Movement_TOD data dictionary
 | notes                                                | TEXT                  | Optional  |                                                                          |
 
 ## Relationships
-![Relationships with the Movement and Movement_TOD tables](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/movement.png)
+![Relationships with the Movement and Movement_TOD tables](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/movement.png)

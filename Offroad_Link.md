@@ -32,4 +32,4 @@ Note: To facilitate drawing these links and nodes, it is preferred that
     link, and the b\_node be located near the last shapepoint.
 
 ## Relationships
-![Relationships with the offroad_link table](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/offroad_link.png)
+![Relationships with the offroad_link table](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/offroad_link.png)

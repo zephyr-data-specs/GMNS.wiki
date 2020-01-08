@@ -1,6 +1,6 @@
 This is a multimodal network from Cambridge, Massachusetts, near the Volpe Center property. There are many examples of bike facilities in this small area, including bike lanes, contraflow bikelanes, cycletracks, and shared paths.
 
-![Expanded Cambridge Network (Basemap: Google Maps)](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/expanded_camb_image.PNG)  
+![Expanded Cambridge Network (Basemap: Google Maps)](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/expanded_camb_image.PNG)  
 _Road\_Links in the Cambridge Network (Basemap: Google Maps.)_  
 Note that, because the shared path contains lane markings, it is considered a road_link (directed) instead of an offroad link (undirected).   
 
@@ -19,14 +19,14 @@ reflect current conditions at these intersections.]
 Node 11 is the Broadway/Ames Street intersection, connecting two streets, a
 walkway, a bike path and a cycle track.
 
-![Image of node 11 and its signal phases and timing](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/node11.png)  
+![Image of node 11 and its signal phases and timing](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/node11.png)  
 _Aerial image: Google Maps_
 
 Node 22 is the Broadway/Third Street/Main Street intersection,
 connecting two streets, where one of the streets (Main Street) has a
 contraflow bike lane.
 
-![Image of node 22 and its signal phases and timing](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/node22.png)  
+![Image of node 22 and its signal phases and timing](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/node22.png)  
 _Aerial image: Google Maps_
 
 Node 7 is the Ames Street/Main Street intersection.

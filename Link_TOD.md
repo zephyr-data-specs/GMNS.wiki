@@ -19,4 +19,4 @@ Link_TOD data dictionary
 | notes                                         | TEXT           | Optional  |                                                                                                                |
 
 ## Relationships
-![Relationships with the link_tod table](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/link_tod.png)
+![Relationships with the link_tod table](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/link_tod.png)

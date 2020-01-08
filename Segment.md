@@ -55,4 +55,4 @@ Road\_Segment data dictionary
 | Other fields                            | INTEGER DOUBLE, TEXT | Optional  | Examples of other fields might include jam density, wave speed, traffic message channel (TMC) identifier, traffic count sensor identifier and location, average daily traffic, and location of the link (political jurisdiction) |
 
 ## Relationships
-![Relationships with the segment table](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/segment.png)
+![Relationships with the segment table](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/segment.png)

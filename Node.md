@@ -14,4 +14,4 @@ zone | TEXT | Optional | Could be a Transportation Analysis Zone (TAZ) or city, 
 Other fields (e.g., area, subarea) | TEXT | Optional | 
 
 ## Relationships
-![Relationships with the node table](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/node.png)
+![Relationships with the node table](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/node.png)

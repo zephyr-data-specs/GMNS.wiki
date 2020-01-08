@@ -32,7 +32,7 @@ are dual-left turn lanes on the opposing traffic side of the centerline,
 they may be labeled -2 and -1.
 
 ![Depicts lanes, with lane -1 to the left of the centerline, and lanes 1, 2, 3 to
-the right of the centerline_](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/spec_figure1.png)  
+the right of the centerline_](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/spec_figure1.png)  
 _Lanes leading to an intersection._ Source: MATSim documentation (2016), with text added by Volpe. 
 
 It is challenging to represent a lane that has different purposes on
@@ -76,4 +76,4 @@ Lane data dictionary
 Note: Either the link_id OR the segment_id are required. When segment_id is used, link_id is still recommended (for human readability). 
 
 ## Relationships
-![Relationships with the Lane table](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/lane.png)
+![Relationships with the Lane table](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/lane.png)

@@ -40,4 +40,4 @@ Note on the _NumberOfLanes_ field: This field is maintained for compatibility wi
     have a number of lanes = 0.
 
 ## Relationships
-![Relationships with the Road_Link table](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/road_link.png)
+![Relationships with the Road_Link table](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/road_link.png)

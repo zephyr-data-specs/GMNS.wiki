@@ -34,7 +34,7 @@ Finally, note that in the figure below, the phases connected by solid lines may 
 operate concurrently, while phases connected by dashed lines may operate
 concurrently.
 
-![Phase numbering convention, described in the body of the text.](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/signal_phase.png)  
+![Phase numbering convention, described in the body of the text.](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/signal_phase.png)  
 _Phase numbering convention._ Source: MassDOT, ACST Final Plan (2014)
 
 The signal phase table associates Movements and Offroad_Links (e.g., crosswalks) with signal phases. A
@@ -111,4 +111,4 @@ Table Signal\_Timing\_Phase data dictionary
 | pedestrian_clearance                                        | INTEGER           | Required  | If a pedestrian phase exists, the flashing don’t walk time.                                                                       |
 
 ## Relationships
-![Relationships with and among the Signal tables](https://github.com/VolpeUSDOT/network_data_specification/raw/master/Images/ER_diagrams/signals.png)
+![Relationships with and among the Signal tables](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/ER_diagrams/signals.png)
