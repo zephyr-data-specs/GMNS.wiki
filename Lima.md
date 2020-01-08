@@ -30,4 +30,4 @@ Note the following limitations observed during the conversion:
 	- Right-turn movements: Inbound -- any right-hand pocket lanes, or the rightmost lane if no pocket lanes present; outbound -- rightmost lane. 
 
     Another option would be to exclude lane information from the movement table (leave the `ib_lane` and `ob_lane` fields blank).
- - The [validation scripts](../blob/master/NetworkX_Validation_Tools/Validation/Description.md) used for the other test networks do not handle networks of this size well, but they do indicate that the network could be cleaned up further (particularly, there are a number of degree-2 nodes, which suggests that some links could be combined).
+ - The [validation scripts](../blob/master/NetworkX_Validation_Tools/Validation/README.md) used for the other test networks do not handle networks of this size well, but they do indicate that the network could be cleaned up further (particularly, there are a number of degree-2 nodes, which suggests that some links could be combined).
