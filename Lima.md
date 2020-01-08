@@ -13,7 +13,7 @@ The network was converted with an [R script](../blob/master/Conversion_Tools/Dyn
  - parameter.dat
  - xy.dat
  
-The script outputs the following files in GMNS format (located [here](../../tree/master/Small_Network_Examples/Lima/GMNS)):
+The script outputs the following files in GMNS format (located [here](../tree/master/Small_Network_Examples/Lima/GMNS)):
  - NODE.csv
  - LINK_GEOMETRY.csv
  - ROAD_LINK.csv

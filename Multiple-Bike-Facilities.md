@@ -4,7 +4,7 @@ This is a multimodal network from Cambridge, Massachusetts, near the Volpe Cente
 _Road\_Links in the Cambridge Network (Basemap: Google Maps.)_  
 Note that, because the shared path contains lane markings, it is considered a road_link (directed) instead of an offroad link (undirected).   
 
-The GMNS representation of this intersection is located in the [Multiple_Bike_Facilities subfolder](../../tree/master/Small_Network_Examples/Multiple_Bike_Facilities) of this GitHub site.
+The GMNS representation of this intersection is located in the [Multiple_Bike_Facilities subfolder](../tree/master/Small_Network_Examples/Multiple_Bike_Facilities) of this GitHub site.
 
 In particular, this example includes a GMNS representation of signals at three
 nodes: 7, 11 and 22. These signals have innovative phasing plans
