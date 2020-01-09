@@ -2,8 +2,8 @@
 
 The Movement file describes how inbound and outbound road\_links
 connect at an intersection. The simplified structure for offroad\_links
-implies that any offroad link can be connected with any other offroad
-link sharing a node; no Movements table is necessary.
+implies that travel can occur from a given offroad link to any offroad
+link sharing a node (including U-turn movements); no Movements table is necessary.
 
 Table 14 Movement data dictionary
 
