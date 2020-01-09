@@ -5,7 +5,7 @@ This network is included with the [DynusT](https://www.dynust.com) software pack
 ![Lima network (Basemap: Google Maps)](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/lima.png)  
 _Lima network (Basemap: Google Maps)_ 
 
-The network was converted with an [R script](../blob/master/Conversion_Tools/DynusT_to_GMNS.R) that uses the following DynusT input files (located [here](../tree/master/Small_Network_Examples/Lima/DynusT)):
+The network was converted with an [R script](../blob/master/Conversion_Tools/DynusT/DynusT_to_GMNS.R) that uses the following DynusT input files (located [here](../tree/master/Small_Network_Examples/Lima/DynusT)):
  - linkname.dat
  - linkxy.dat
  - movement.dat
