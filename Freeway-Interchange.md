@@ -8,7 +8,7 @@ _Burlington: I-95 / Middlesex Turnpike (Basemap: Google Maps)_
 ![Burlington:  OpenstreetMap and Links  (Basemap: OpenStreetMaps)](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/spec_figure3.png)  
 _Burlington:  OpenstreetMap and Links  (Basemap: OpenStreetMaps)_  
 
-The network was taken from Arnold data.  After some cleanup, it has the following appearance in a GIS
+The network was taken from ARNOLD (All Road Network of Linear Referenced Data).  After some cleanup, it has the following appearance in a GIS
 ![Burlington Network (nodes and link numbers) (Basemap: Google Maps)](https://github.com/zephyr-data-specs/GMNS/raw/master/Images/spec_figure4.png)  
 _Figure 4. Burlington Network (nodes and link_geometry numbers) (Basemap: Google Maps)_  
 
