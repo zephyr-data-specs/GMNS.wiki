@@ -26,7 +26,7 @@ feet downstream of Node 12, would have the following segment:
 
   - end\_lr = 6000 feet
 
-Most of the fields in the road\_segment table are simply inherited from
+Most of the fields in the segment table are simply inherited from
 the road\_link table. When values are present in these fields, these
 values override the values in the link table along the segment.
 
