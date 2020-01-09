@@ -38,12 +38,12 @@ _Lanes leading to an intersection._ Source: MATSim documentation (2016), with te
 It is challenging to represent a lane that has different purposes on
 different sections of a lane (e.g., a merge lane downstream of a signal,
 which then becomes a parking lane, and then becomes a right-turn
-pocket). Segments (section ) are used to identify the places where lane
+pocket). Segments are used to identify the places where lane
 transitions occur.
 
 The Lane file includes the typical allocation of lanes. It does not
 include special time-of-day restrictions. These are covered in the
-optional Lane\_Use file.
+optional Link\_TOD file.
 
 To enable special purpose lanes (e.g., car pool, separated bicycle) to
 be coded without use of a separate link, optional Barrier fields
