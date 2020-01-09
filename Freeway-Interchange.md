@@ -17,4 +17,4 @@ _An example of a portion of the Lane table. (Basemap: Google Maps)_
 
 Note, that Segment 101 is a portion of Road_Link 578761; it denotes the portion of the link containing the left-turn pocket lane that crosses the centerline (Lane_Number -1). 
 
-The GMNS representation of this intersection is located in the [Small_Network_Examples subfolder](../tree/master/Small_Network_Examples) of this GitHub site.
+The GMNS representation of this intersection is located in the [Freeway_Interchange subfolder](../tree/master/Small_Network_Examples/Freeway_Interchange) of this GitHub site.
