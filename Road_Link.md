@@ -2,7 +2,7 @@
 
 **A road\_link** is a **directed edge** in a network, defined by the
 nodes it travels from and to. It may have associated geometry, as
-defined by a reference to the Link_Geometry table. Links have three
+defined by a reference to the [Link_Geometry](../Link_Geometry) table. Links have three
 types of attributes:
 
   - Those that define the physical location of the link, inherited from
@@ -33,7 +33,7 @@ Road\_link data dictionary
 | allowed\_uses                           | Use\_Set              | Optional  | Set of allowed uses: SHOULDER, PARKING, WALK, ALL, BIKE, AUTO, HOV2, HOV3, TRUCK, BUS, etc.                                                                                   |
 | Other fields                            | INTEGER, DOUBLE, TEXT | Optional  | Examples of other fields might include jam density, wave speed, traffic message channel (TMC) identifier, traffic count sensor identifier and location, average daily traffic |
 
-Note on the _NumberOfLanes_ field: This field is maintained for compatibility with static models, where
+Note on the _lanes_ field: This field is maintained for compatibility with static models, where
     the Lanes table is not used. Here, it is treated as the number of
     permanent lanes (not including turn pockets) open to motor vehicles.
     Therefore, a link which acts solely as a contra-flow bike lane will
