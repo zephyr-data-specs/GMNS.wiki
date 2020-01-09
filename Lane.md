@@ -3,7 +3,7 @@
 The lane file allocates portions of the physical right-of-way that might
 be used for travel. It might be a travel lane, bike lane, or a parking
 lane. Lanes can be determined by examining a high-resolution aerial
-photo. Lanes only are included in road\_links, offroad\_links are
+photo. Lanes only are included in road\_links; offroad\_links are
 assumed to have no lane controls or directionality. Lanes are uniquely
 identified in one of two ways:
 
