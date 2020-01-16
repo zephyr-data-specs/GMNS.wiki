@@ -12,6 +12,7 @@ Link_TOD data dictionary
 | --------------------------------------------- | -------------- | --------- | -------------------------------------------------------------------------------------------------------------- |
 | link_tod\_id  | Link_TOD\_ID  | Required  | Primary key                                                                                                    |
 | road\_link\_id | Road\_Link\_ID | Required  | Foreign key, road\_link table                                                                                  |
+| segment\_id | Segment\_ID | Optional  | Foreign key, segment table. If no value is entered, this table row applies to the entire road\_link |
 | lane\_number   | INTEGER        | Optional  | Foreign key, lanes table. If no value is entered, this table row applies to all of the lanes on the road\_link |
 | time_day        | TimeDay\_Set   | Optional  | Define the availability/role of lane at different dates and times                                              |
 | allowed\_uses                                 | Use\_Set       | Required  |                                                                                                                |
