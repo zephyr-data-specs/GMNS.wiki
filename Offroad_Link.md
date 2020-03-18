@@ -1,4 +1,4 @@
-# Offroad\_Link
+# offroad\_link
 
 An **offroad\_link** is an **edge** that locates footways (e.g.,
 sidewalks, crosswalks) on a map, defined by the two nodes it connects.
@@ -14,17 +14,17 @@ allowed. Pedestrian travel can be routed by using offroad links and auto
 network links. Note that a bicycle/pedestrian shared use path could be
 treated as either a road\_link or as an offroad\_link.
 
-Offroad\_link data dictionary
+offroad\_link data dictionary
 
 | Field                                   | Type                  | Required? | Comment                                                                                                                                                                                                    |
 | --------------------------------------- | --------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| link\_id | Link\_ID              | Required  | Primary key                                                                                                                                                                                                |
+| offroad_link\_id | Offroad_Link\_ID              | Required  | Primary key                                                                                                                                                                                                |
 | name                                    | TEXT                  | Optional  |                                                                                                                                                                                                            |
-| a\_node                                 | Vertex\_ID            | Required  | Foreign key (Node table)                                                                                                                                                                             |
-| b\_node                                 | Vertex\_ID            | Required  | Foreign key (Node table)                                                                                                                                                                                  |
-| link_geometry\_id                      | Link_Geometry\_ID    | Optional  | Foreign key (Link_Geometry table)                                                                                                                                                                        |
-| assoc\_road\_link                       | Link\_ID              | Optional  | For sidewalks, the associated road link (Foreign key, road\_links table)                                                                                                                                   |
-| assoc\_road\_node                       | Node\_ID              | Optional  | For sidewalks, the to\_node of the associated road link (i.e., the side of the road that the sidewalk is on). For crosswalks at an intersection, the node for the intersection. (Foreign key, nodes table) |
+| a\_node_id                                 | Node\_ID            | Required  | Foreign key (Node table)                                                                                                                                                                             |
+| b\_node_id                                 | Node\_ID            | Required  | Foreign key (Node table)                                                                                                                                                                                  |
+| link_geom\_id                      | Link_Geometry\_ID    | Optional  | Foreign key (Link_Geometry table)                                                                                                                                                                        |
+| assoc\_road\_link_id                     | Link\_ID              | Optional  | For sidewalks, the associated road link (Foreign key, road\_links table)                                                                                                                                   |
+| assoc\_road\_node_id                       | Node\_ID              | Optional  | For sidewalks, the to\_node of the associated road link (i.e., the side of the road that the sidewalk is on). For crosswalks at an intersection, the node for the intersection. (Foreign key, nodes table) |
 | Other fields                            | INTEGER, DOUBLE, TEXT | Optional  |                                                                                                                                                                                                            |
   
 Note: To facilitate drawing these links and nodes, it is preferred that

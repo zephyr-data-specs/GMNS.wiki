@@ -1,4 +1,4 @@
-##	Segment	
+##	segment	
 
 A road segment is a portion of a road\_link. It is similar to a linear
 event in ESRI, and is typically used to indicate where the number of
@@ -7,7 +7,7 @@ used to define a segment:
 
   - road\_link\_id
 
-  - ref\_node, the node from which the linear referencing starts (typically the from_node of the road_link)
+  - ref\_node_id, the node from which the linear referencing starts (typically the from_node of the road_link)
 
   - start\_lr, the start of the segment, measured as distance from
     the ref\_node
@@ -20,7 +20,7 @@ feet downstream of Node 12, would have the following segment:
 
   - link\_id = 102
 
-  - ref\_node = 12
+  - ref\_node_id = 12
 
   - start\_lr = 1000 feet
 
@@ -35,19 +35,19 @@ segment’s characteristics should prevail. Partial overlap of segments is
 more complicated; validation tools should throw a warning in this
 scenario.
 
-Road\_Segment data dictionary
+segment data dictionary
 
 | Field                                   | Type                 | Required? | Comment                                                                                                                                                                                                                          |
 | --------------------------------------- | -------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | segment\_id                             | Segment\_ID          | Required  | Primary key                                                                                                                                                                                                                      |
 | road_link\_id | Road_Link\_ID             | Required  | The link that the segment is located on (Foreign key, road\_links table)                                                                                                                                                         |
-| ref\_node                               | Node\_ID             | Required  | Foreign key – Nodes table, where the distance is 0                                                                                                                                                                               |
+| ref\_node_id                               | Node\_ID             | Required  | Foreign key – Nodes table, where the distance is 0                                                                                                                                                                               |
 | start\_lr                         | DOUBLE               | Required  | Distance from Ref\_Node                                                                                                                                                                                                          |
 | end\_lr                           | DOUBLE               | Required  | Distance from Ref\_Node                                                                                                                                                                                                          |
 | capacity                                | INTEGER              | Optional  | Capacity (veh / hr)                                                                                                                                                                                                              |
 | free_speed                               | INTEGER              | Optional  | Free flow speed                                                                                                                                                                                                                  |
-| lanes_added_l                           | INTEGER              | Optional  | # of lanes added on the left of the road link (negative indicates a lane drop).                                                                                                                                                                                      |
-| lanes_added_r                           | INTEGER              | Optional  | # of lanes added on the right of the road link (negative indicates a lane drop).                                                                                                                                                                                      |
+| l_lanes_added                           | INTEGER              | Optional  | # of lanes added on the left of the road link (negative indicates a lane drop).                                                                                                                                                                                      |
+| r_lanes_added                           | INTEGER              | Optional  | # of lanes added on the right of the road link (negative indicates a lane drop).                                                                                                                                                                                      |
 | bike_facility                            | TEXT                 | Optional  | Type of bicycle accommodation: Unknown, None, WCL, Bikelane, Cycletrack                                                                                                                                                          |
 | ped_facility                             | TEXT                 | Optional  | Type of pedestrian accommodation: Unknown, None, Shoulder, Sidewalk                                                                                                                                                              |
 | parking                                 | TEXT                 | Optional  | Type of parking: Unknown, None, Parallel, Angle, Other                                                                                                                                                                           |

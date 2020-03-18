@@ -1,4 +1,4 @@
-# Lane
+# lane
 
 The lane file allocates portions of the physical right-of-way that might
 be used for travel. It might be a travel lane, bike lane, or a parking
@@ -41,9 +41,9 @@ which then becomes a parking lane, and then becomes a right-turn
 pocket). Segments are used to identify the places where lane
 transitions occur.
 
-The Lane file includes the typical allocation of lanes. It does not
+The lane file includes the typical allocation of lanes. It does not
 include special time-of-day restrictions. These are covered in the
-optional Link\_TOD file.
+optional link\_tod file.
 
 To enable special purpose lanes (e.g., car pool, separated bicycle) to
 be coded without use of a separate link, optional Barrier fields
@@ -59,17 +59,17 @@ a lane. Values for the Barrier field include
   - Physical. A physical barrier (e.g., a curb, Jersey barrier) is in
     place.
 
-Lane data dictionary
+lane data dictionary
 
 | Field                                       | Type           | Required?                   | Comment                                                                                         |
 | ------------------------------------------- | -------------- | --------------------------- | ----------------------------------------------------------------------------------------------- |
 | lane\_id     | Lane\_ID       | Required                    | Primary key                                                                                     |
 | road_link\_id     | Road\_Link\_ID | Conditionally Required (See note) | Foreign key, Road\_link\_id                                                                     |
 | segment\_id  | Segment\_ID    | Conditionally Required      | Associated segment (Blank = lane traverses entire link) Foreign key (Segment table)             |
-| lane\_number | INTEGER        | Required                    | e.g., -1, 1, 2 (use left-to-right numbering)                                                    |
+| lane\_num | INTEGER        | Required                    | e.g., -1, 1, 2 (use left-to-right numbering)                                                    |
 | allowed\_uses                               | Use\_Set       | Required                    | Set of allowed uses: SHOULDER, PARKING, WALK, ALL, BIKE, AUTO, HOV2, HOV3, TRUCK, BUS, etc.     |
-| barrier\_r                              | Barrier\_ID    | Optional                    | Whether a barrier exists to prevent vehicles from changing lanes to the right (default is NONE) |
-| barrier\_l                               | Barrier\_ID    | Optional                    | Whether a barrier exists to prevent vehicles from changing lanes to the left (default is NONE)  |
+| r_barrier                              | Barrier\_ID    | Optional                    | Whether a barrier exists to prevent vehicles from changing lanes to the right (default is NONE) |
+| l_barrier                               | Barrier\_ID    | Optional                    | Whether a barrier exists to prevent vehicles from changing lanes to the left (default is NONE)  |
 | width                                       | DOUBLE         | Optional                    | Width of the lane                                                                               |
 | notes                                       | TEXT           | Optional                    |                                                                                                 |
 

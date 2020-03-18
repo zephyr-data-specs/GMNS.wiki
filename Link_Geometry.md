@@ -1,5 +1,5 @@
-#	Link_Geometry	
-The Link_Geometry is a foundational object that contains the physical
+#	link_geometry	
+The link_geometry is a foundational object that contains the physical
 characteristics of the links used in GMNS. A link object can
 (optionally) reference this object to include physical information in
 the network. Currently, GMNS uses road links (for places where vehicles
@@ -10,14 +10,12 @@ the same Link_Geometry (for example, two directions on a road may share
 the same line geometry). The Link_Geometry field is similar to the concept of a
 [way](https://wiki.openstreetmap.org/wiki/Way) in OpenStreetMap.
 
-Link_Geometry data dictionary
+link_geometry data dictionary
 
 | Field                                               | Type                  | Required?  | Comment                                                                                                                                              |
 | --------------------------------------------------- | --------------------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| link_geometry\_id | Link\_ID            | Required | Primary key, could be SharedStreets Geometry ID                                                                                                    |
+| link_geom\_id | Link\_Geometry_ID            | Required | Primary key, could be SharedStreets Geometry ID                                                                                                    |
 | name                                              | TEXT                | Optional |                                                                                                                                                      |
-| facility\_type                                      | TEXT                  | Optional   | e.g., functional class                                                                                                                               |
-| grade                                               | DOUBLE                | Optional   | % grade, negative is downhill                                                                                                   |
 | geometry                                            | Geometry              | Optional   | Link geometry, specific format could be WKT, GeoJSON, PostGIS geometry datatype                                                                      |
 | length                                              | DOUBLE                | Optional   | The length of the link                                                                                                                               |
 | row_width                                            | DOUBLE                | Optional   | Width of the entire right-of-way. May be useful for predicting what changes might be possible in future years.                                       |
