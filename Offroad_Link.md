@@ -24,7 +24,7 @@ offroad\_link data dictionary
 | b\_node_id                                 | Node\_ID            | Required  | Foreign key (Node table)                                                                                                                                                                                  |
 | link_geom\_id                      | Link_Geometry\_ID    | Optional  | Foreign key (Link_Geometry table)                                                                                                                                                                        |
 | assoc\_road\_link_id                     | Link\_ID              | Optional  | For sidewalks, the associated road link (Foreign key, road\_links table)                                                                                                                                   |
-| assoc\_road\_node_id                       | Node\_ID              | Optional  | For sidewalks, the to\_node of the associated road link (i.e., the side of the road that the sidewalk is on). For crosswalks at an intersection, the node for the intersection. (Foreign key, nodes table) |
+| assoc\_node_id                       | Node\_ID              | Optional  | For crosswalks at an intersection, the node for the intersection. (Foreign key, nodes table) |
 | Other fields                            | INTEGER, DOUBLE, TEXT | Optional  |                                                                                                                                                                                                            |
   
 Note: To facilitate drawing these links and nodes, it is preferred that
