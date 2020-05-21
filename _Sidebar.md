@@ -1,7 +1,8 @@
-- [GMNS v0.80](Home)
+- [GMNS v0.85](Home)
 - [Requirements](Requirements)
 - [Definitions and Datatypes](Definitions-and-Datatypes)
 - [Related Data Models](Related-Data-Models)
+- [**Specification Documentation**](https://github.com/zephyr-data-specs/GMNS/tree/master/Specification)
 - Examples
    - [Lima Network](Lima)
    - [Freeway Interchange](Freeway-Interchange)  
