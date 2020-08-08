@@ -1,4 +1,4 @@
-# Example: Lima Network
+# Example: Lima Network :warning:
 
 This network is included with the [DynusT](https://www.dynust.com) software package. It has the following appearance in a GIS:
 
