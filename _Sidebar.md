@@ -1,4 +1,4 @@
-- [GMNS v0.85](Home)
+- [GMNS v0.90](Home)
 - [Requirements](Requirements)
 - [Definitions and Datatypes](Definitions-and-Datatypes)
 - [Related Data Models](Related-Data-Models)
