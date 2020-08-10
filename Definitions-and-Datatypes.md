@@ -35,9 +35,7 @@ such as:
 
   - Shapepoints that place the edge on a map.
 
-In GMNS, directed edges are called road\_links, undirected edges are
-called offroad\_links, and the physical characteristics of an edge are
-stored in a separate Link_Geometry table.
+In GMNS, links are edges that may be either or undirected. Directed links are used for roads (one link for each direction) while undirected links are used for pedestrian facilities. The geometry of an edge may be stored directly on the link, or in a separate Geometry table.
 
 An edge may also have operational characteristics:
 
@@ -53,7 +51,7 @@ An edge may also have operational characteristics:
 
 Types of edges used in GMNS include
 
-  - Road\_Links, which run between nodes
+  - Links, which run between nodes
 
   - Segments, which are portions of a Road\_Link, defined by
     linear references along the link
@@ -62,8 +60,6 @@ Types of edges used in GMNS include
 
   - Movements, which connect inbound and outbound links/lanes at
     intersections
-
-  - Offroad\_Links, which represent sidewalks and other footways.
 
 ## Use
 
@@ -122,21 +118,30 @@ string), the following datatypes are proposed:
 
 # Abbreviations
 
-The following abbreviations are used in data field names. However, note that all field names are lowercase, including these abbreviations.
+The following abbreviations are used in data field names. 
 
 Abbreviation | Meaning
 ---|---
-GTFS | General Transit Feed Specification
-HOV | high-occupancy vehicle
-IB | inbound
+coord | coordinate or coordination
+ctrl | control
+dir | direction or directed
+gtfs | General Transit Feed Specification
+hov | high-occupancy vehicle
+ib | inbound
 ID | Identifier
-L | Left
-LR | linear reference
-MV | motor vehicle
-OB | outbound
-PCE | passenger car equivalent
-R | Right
-ROW | right-of-way
-TOD | time of day (includes day of week)
-WKT | well-known text
+l | Left
+loc | location
+lr | linear reference
+max | maximum
+min | minimum
+mv | motor vehicle
+mvmt | movement
+num | number
+ob | outbound
+ped | pedestrian
+pce | passenger car equivalent
+r | Right
+row | right-of-way
+tod | time of day (includes day of week)
+wkt | well-known text
 
