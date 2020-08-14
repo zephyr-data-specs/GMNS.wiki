@@ -1,4 +1,4 @@
-#	Example: Freeway interchange ⚠️ 
+#	Example: Freeway interchange 
 
 This is the interchange between I-95 south and Middlesex Turnpike in Burlington, Massachusetts.  
 
