@@ -1,4 +1,4 @@
-# Example: Lima Network ⚠️ 
+# Example: Lima Network 
 
 This network is included with the [DynusT](https://www.dynust.com) software package. It has the following appearance in a GIS:
 
@@ -14,12 +14,13 @@ The network was converted with an [R script](../blob/master/Conversion_Tools/Dyn
  - xy.dat
  
 The script outputs the following files in GMNS format (located [here](../tree/master/Small_Network_Examples/Lima/GMNS)):
- - NODE.csv
- - LINK_GEOMETRY.csv
- - ROAD_LINK.csv
- - SEGMENT.csv
- - LANE.csv
- - MOVEMENT.csv
+ - node.csv
+ - geometry.csv
+ - link.csv
+ - segment.csv
+ - lane.csv
+ - segment_lane.csv
+ - movement.csv
  
 Note the following limitations observed during the conversion:
  - DynusT allows one default length for pocket lanes to be specified for the entire network -- in this example, it was specified as 200 feet. However, there were several links in the dataset where pocket lanes were present but the length of the link was less than 200 feet long. The result is several segments where the `start_lr` is negative.
