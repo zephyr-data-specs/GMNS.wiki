@@ -6,5 +6,5 @@
 - Examples
    - [Lima Network](Lima)
    - [Freeway Interchange](Freeway-Interchange)  
-   - [Multiple Bike Facilities](Multiple-Bike-Facilities)
+   - [Multimodal Intersection](https://github.com/zephyr-data-specs/GMNS/blob/updates/Small_Network_Examples/Cambridge_v090/readme.md)
 - [Issues](Issues)
